@@ -12,9 +12,5 @@ Operations to be performed with data types listed above are:
 
 1. Search for **Account Number** and gain access to **Currency** and **Amount* of the account. 
 2. Add and deduct founds from the **Amount**.
-3. 
-
-Access logic should go as follows: 
-    + Account Number
-      + Currency
-        + Amount
+3. Delete **Account Number**, which will delete all of the other information. 
+ 
