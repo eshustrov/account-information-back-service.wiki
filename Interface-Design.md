@@ -26,7 +26,7 @@ Operations to be performed with data types listed above are:
    Output: **Account Holder**, **Currency**, **Account Balance**, **Address*
 
 2. Input: **Account Holder's name**
-   Output: **Account Number**, **Currency**, **Account Balance**, **Address* 
+   Output: **Account Number**, **Currency**, **Account Balance**, **Address**
 
 3. Input: **Funds** Deposit/Withdrawal  
    Output: **New Account Balance**
