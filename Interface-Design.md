@@ -23,7 +23,7 @@ Operations to be performed with data types listed above are:
    Output: **New Account Number** 
 
 1. Input: **Account Number**
-   Output: **Account Holder**, **Currency**, **Account Balance**, **Address*
+   Output: **Account Holder**, **Currency**, **Account Balance**, **Address**
 
 2. Input: **Account Holder's name**
    Output: **Account Number**, **Currency**, **Account Balance**, **Address**
