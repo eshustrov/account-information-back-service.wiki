@@ -31,7 +31,7 @@ Operations to be performed with data types listed above are:
    Result: **Transfer of funds**
 
 5. Input: **Account Number 1 in USD**, **Account Number 2 in EUR**, **Currency Amount**, **Exchange Rate**
-   Result: **Conversion and Transfer of funds**
+   Result: **Conversion and Transfer of funds**, **Change in balance of accounts**
 
 6. Input: **Account Number**, **Number of years**
    Result: **Account is closed for Number of years**
