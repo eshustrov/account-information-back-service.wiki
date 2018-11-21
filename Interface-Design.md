@@ -7,7 +7,6 @@ Account Information Back Service will allow for business to access and manipulat
 * Account Number (in form 000-000-0000)
 * Currency 
 * Amount 
-* Address
 
 Operations to be performed with data types listed above are: 
 
@@ -19,14 +18,14 @@ Operations to be performed with data types listed above are:
  
 # Interface Operations
 
-1. Input: **New Name**, **Currency**, **Address**
+1. Input: **New Name**, **Currency**
    Output: **New Account Number** 
 
 1. Input: **Account Number**
-   Output: **Account Holder**, **Currency**, **Account Balance**, **Address**
+   Output: **Account Holder**, **Currency**, **Account Balance**
 
 2. Input: **Account Holder's name**
-   Output: **Account Number**, **Currency**, **Account Balance**, **Address**
+   Output: **Account Number**, **Currency**, **Account Balance**
 
 3. Input: **Funds** Deposit/Withdrawal  
    Output: **New Account Balance**
