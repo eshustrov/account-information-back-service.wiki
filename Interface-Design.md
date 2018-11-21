@@ -18,17 +18,23 @@ Operations to be performed with data types listed above are:
  
 # Interface Operations
 
-1. Input: **New Name**, **Currency**
-   Output: **New Account Number** 
+1. Input: **Account Holder**, **Currency**
+   Result: **New Account Number**
 
-1. Input: **Account Number**
-   Output: **Account Holder**, **Currency**, **Account Balance**
+2. Input: **Account Number**
+   Result: **Balance**
 
-2. Input: **Account Holder's name**
-   Output: **Account Number**, **Currency**, **Account Balance**
+3. Input: **Account Number**, **Amount for Withdrawal/Deposit**
+   Result: **Updated Balance**
 
-3. Input: **Funds** Deposit/Withdrawal  
-   Output: **New Account Balance**
+4. Input: **Account Number 1**, **Account Number 2**, **Currency Amount**
+   Result: **Transfer of funds**
+
+5. Input: **Account Number 1 in USD**, **Account Number 2 in EUR**, **Currency Amount**, **Exchange Rate**
+   Result: **Conversion and Transfer of funds**
+
+6. Input: **Account Number**, **Number of years**
+   Result: **Account is closed for Number of years**
 
 
  
