@@ -19,7 +19,7 @@ Operations to be performed with data types listed above are:
 # Interface Operations
 
 1. Input: **Account Holder**, **Currency**
-   Result: **New Account Number**
+   Result: **New Account Number in the system**
 
 2. Input: **Account Number**
    Result: **Balance**
@@ -28,7 +28,7 @@ Operations to be performed with data types listed above are:
    Result: **Updated Balance**
 
 4. Input: **Account Number 1**, **Account Number 2**, **Currency Amount**
-   Result: **Transfer of funds**
+   Result: **Transfer of funds**, **Change in balance of accounts**
 
 5. Input: **Account Number 1 in USD**, **Account Number 2 in EUR**, **Currency Amount**, **Exchange Rate**
    Result: **Conversion and Transfer of funds**, **Change in balance of accounts**
