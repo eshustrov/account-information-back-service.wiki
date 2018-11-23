@@ -36,6 +36,8 @@ Operations to be performed with data types listed above are:
 6. Input: **Account Number**, **Number of years**
    Result: **Account is closed for Number of years**
 
+# Interface Operations 2.0
+
 New account Operation
 **OpenAccount(String Currency): String AccountNumber**
 
