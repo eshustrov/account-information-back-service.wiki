@@ -22,9 +22,9 @@ Operations to be performed with data types listed above are:
 
   Opens a new account in the specified currency. Provides the account number.
 
-* **GetAccountBalance(string AccountNumber): decimal Amount**
+* **GetAccountBalance(string AccountNumber): (decimal Amount, string Currency)**
 
-  Provides the account balance by the account number.
+  Provides the account balance and currency by the account number.
 
 Account Deposit
 **AccountDeposit(String AccountNumber, double FundsAmount): double AccountBalance**
