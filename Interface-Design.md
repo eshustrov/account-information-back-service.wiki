@@ -18,11 +18,11 @@ Operations to be performed with data types listed above are:
 
 # Service Interface
 
-* **OpenAccount(string Currency): string AccountNumber**
+* **OpenAccount**(string **Currency**): string **AccountNumber**
 
   Opens a new account in the specified currency. Provides the account number.
 
-* **GetAccountBalance(string AccountNumber): (decimal Amount, string Currency)**
+* **GetAccountBalance**(string **AccountNumber**): (decimal **Amount**, string **Currency**)
 
   Provides the account balance and currency by the account number.
 
