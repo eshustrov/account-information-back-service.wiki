@@ -53,3 +53,5 @@ Account Withdrawal
 Funds transfer
 **FundsTransfer(String AccountNumber1, String AccountNumber2, double FundsAmount): double AccountBalance1, double AccountBalance2**
  
+Currency exchange
+**CurrencyExchange(String AccountNumber1, String AccountNumber2, double FundsAmount): double AccountBalance1, double AccountBalance2, double ExchangeRate**
