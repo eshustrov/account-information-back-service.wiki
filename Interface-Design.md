@@ -36,5 +36,18 @@ Operations to be performed with data types listed above are:
 6. Input: **Account Number**, **Number of years**
    Result: **Account is closed for Number of years**
 
+New account Operation
+**OpenAccount(String Currency): String AccountNumber**
 
+Account balance
+**AccountBalance(String AccountNumber): double AccountBalance**
+
+Account Deposit
+**AccountDeposit(String AccountNumber, double FundsAmount): double AccountBalance**
+
+Account Withdrawal 
+**AccountWithdrawal(String AccountNumber, double FundsAmount): double AccountBalance**
+
+Funds transfer
+**FundsTransfer(String AccountNumber1, String AccountNumber2, double FundsAmount): double AccountBalance1, double AccountBalance2**
  
