@@ -34,6 +34,6 @@ Operations to be performed with data types listed above are:
 
   Withdraws funds from an account in the account currency.
 
-* **CloseAccount**(string **AccountNumber**, decimal **TimePeriod**)
+* **CloseAccount**(string **AccountNumber**, decimal **PeriodInMonths**)
 
   Closes an account for a provided time. 
