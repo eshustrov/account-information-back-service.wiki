@@ -26,11 +26,11 @@ Operations to be performed with data types listed above are:
 
   Provides the account balance and currency by the account number.
 
-* **AddToAccount**(string **AccountNumber**, decimal **Amount**, string **Currency**)
+* **ToDeposit**(string **AccountNumber**, decimal **Amount**, string **Currency**)
 
   Deposits funds to an account in the account currency. 
 
-* **DeductFromAccount**(string **AccountNumber**, decimal **Amount**, string **Currency**)
+* **ToWithdraw**(string **AccountNumber**, decimal **Amount**, string **Currency**)
 
   Withdraws funds from an account in the account currency.
 
