@@ -34,6 +34,6 @@ Operations to be performed with data types listed above are:
 
   Withdraws funds from an account in the account currency. Provides new account balance.
 
-* **CloseAccount**(string **AccountNumber**)
+* **CloseAccount**(string **AccountNumber**): (decimal **Amount**, string **Currency**)
 
-  Closes an account.
+  Closes an account. Provides the final account balance.
