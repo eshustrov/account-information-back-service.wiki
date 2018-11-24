@@ -26,14 +26,14 @@ Operations to be performed with data types listed above are:
 
   Provides the account balance and currency by the account number.
 
-* **ToDeposit**(string **AccountNumber**, decimal **Amount**)
+* **ToDeposit**(string **AccountNumber**, decimal **Amount**): (decimal **NewBalance**)
 
-  Deposits funds to an account in the account currency. 
+  Deposits funds to an account in the account currency. Provides new account balance.
 
-* **ToWithdraw**(string **AccountNumber**, decimal **Amount**)
+* **ToWithdraw**(string **AccountNumber**, decimal **Amount**): (decimal **NewBalance**)
 
-  Withdraws funds from an account in the account currency.
+  Withdraws funds from an account in the account currency. Provides new account balance.
 
-* **CloseAccount**(string **AccountNumber**, decimal **NumberOfMonths**)
+* **CloseAccount**(string **AccountNumber**)
 
-  Closes an account for a provided time. 
+  Closes an account.
