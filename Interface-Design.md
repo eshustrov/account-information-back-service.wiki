@@ -11,7 +11,7 @@ Account Information Back Service will allow for business to access and manipulat
 Operations to be performed with data types listed above are: 
 
 * Open a new account in a specific currency.
-* Provides an account balancy and currency.
+* Provides an account balance and currency.
 * Deposit funds to an account in the account currency.
 * Withdraw funds from an account in the account currency.
 * Close an account.
@@ -26,14 +26,14 @@ Operations to be performed with data types listed above are:
 
   Provides the account balance and currency by the account number.
 
-Account Deposit
-**AccountDeposit(String AccountNumber, double FundsAmount): double AccountBalance**
+* **AddToAccount**(string **AccountNumber**, decimal **Amount**, string **Currency**): (decimal **Amount**, string **C
 
-Account Withdrawal 
-**AccountWithdrawal(String AccountNumber, double FundsAmount): double AccountBalance**
+  Deposits funds to an account in the account currency. Provides updated account balance. 
 
-Funds transfer
-**FundsTransfer(String AccountNumber1, String AccountNumber2, double FundsAmount): double AccountBalance1, double AccountBalance2**
- 
-Currency exchange
-**CurrencyExchange(String AccountNumber1, String AccountNumber2, double FundsAmount): double AccountBalance1, double AccountBalance2, double ExchangeRate**
+* **DeductFromAccount**(string **AccountNumber**, decimal **Amount**, string **Currency**): 
+
+  Withdraws funds from an account in the account currency. Provides updated account balance. 
+
+* **CloseAccount**(string **AccountNumber**, integer **Timing**)
+
+  Closes an account for a provided time. 
