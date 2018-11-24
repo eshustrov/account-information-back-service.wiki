@@ -30,7 +30,7 @@ Operations to be performed with data types listed above are:
 
   Deposits funds to an account in the account currency. 
 
-* **DeductFromAccount**(string **AccountNumber**, decimal **Amount**, string **Currency**): 
+* **DeductFromAccount**(string **AccountNumber**, decimal **Amount**, string **Currency**)
 
   Withdraws funds from an account in the account currency.
 
